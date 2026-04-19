@@ -1,5 +1,4 @@
-* {
-  border: 1px dashed blue;
+
 }
 * {
   margin: 0;
@@ -47,7 +46,7 @@ main aside li {
   background-color: crimson;
   color: white;
   border-radius: 0.25rem;
-  font-size: 14pt;
+  font-size: 12pt;
 }
 
 figure {
@@ -62,7 +61,4 @@ footer {
   padding: 1rem;
   background-color: black;
   color: white;
-}
-aside {
-  margin: 0.25rem;
 }
